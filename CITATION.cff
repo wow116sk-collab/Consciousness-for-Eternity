@@ -9,8 +9,8 @@ type: dataset
 authors:
   - given-names: Pitarn
     family-names: Rungsiyapornratana
-version: "2.33"
-date-released: "2026-07-18"
+version: "2.34"
+date-released: "2026-12-17"
 license: CC-BY-4.0
 url: "https://github.com/wow116sk-collab/Consciousness-for-Eternity"
 repository-code: "https://github.com/wow116sk-collab/Consciousness-for-Eternity"
