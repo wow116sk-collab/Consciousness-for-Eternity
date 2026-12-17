@@ -12,7 +12,7 @@ The author is Pitarn Rungsiyapornratana. The work is archived on Zenodo (concept
 
 `Consciousness_for_Eternity.md` (~1340 lines) is the **canonical document**. Everything else is derived from it or describes it:
 
-- `Consciousness_for_Eternity_v2.33.pdf` — a generated reading view (named with the version it was generated from; the prior-version PDF is deleted on each bump). **Note (V2.34):** the committed PDFs are currently one version behind the `.md` — the V2.34 pass was Markdown-only and the render was deliberately not reproduced by a different tool; regenerate on the author's pipeline and rename to `_v2.34.pdf` at the next opportunity. It is committed at the repo root (the `.gitignore` `/rendered/` rule and commented-out `*.pdf` rule anticipate a future move to a generated-only workflow, but the current PDF is tracked and named with its version).
+- `Consciousness_for_Eternity_v2.34.pdf` — a generated reading view (named with the current version; the prior-version PDF is deleted on each bump). `Consciousness_for_Eternity_v2.34_reader.pdf` is the same text without Appendix A and the version-numbering note. Both are committed at the repo root (the `.gitignore` `/rendered/` rule and commented-out `*.pdf` rule anticipate a future move to a generated-only workflow, but the current PDFs are tracked and named with their version).
 - `README.md`, `CITATION.cff`, `.zenodo.json` — metadata *about* the document (title, version, DOI, keywords, license).
 - `CONNECTION_MAP.md` — a cross-document index tying CoE to three sibling frameworks (see below).
 

@@ -53,8 +53,6 @@ CoE is the master metaphysical framework in a larger program aimed at long-horiz
 
 Archived on Zenodo under a **concept DOI** — [10.5281/zenodo.21156743](https://doi.org/10.5281/zenodo.21156743) — which always resolves to the latest version. Each tagged GitHub release (e.g. `v2.34`) also receives its own version DOI under that concept.
 
-> **Render note (V2.34):** the committed PDFs (`Consciousness_for_Eternity_v2.33.pdf` and the reader variant) are the **V2.33** render. The V2.34 fact-check pass changed the Markdown only; the `.md` is the single source of truth, and the PDFs will carry V2.34 when they are next regenerated on the author's own pipeline.
-
 ## License
 
 Released under **[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)** — free to use and adapt **with attribution**. See [`LICENSE`](./LICENSE).
